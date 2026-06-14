@@ -1,0 +1,15 @@
+# Build outputs & binaries — regenerable, not committed
+*.img
+*.cpio.gz
+**/bzImage
+**/vmlinux
+*.o
+*.ko
+
+# Local kernel source / build trees (if checked out alongside)
+/src/
+/build-*/
+/rust-kernel/
+/downloads/
+/rootfs-debian/
+/rootfs-build/
